@@ -1,0 +1,9 @@
+{
+  "name": "lingoblend-dict",
+  "title": "LingoBlend Dictionaries",
+  "mount": "settings",
+  "description": "Download the companion dictionary for a LingoBlend blended book, so looking a word up shows the word it replaced.",
+  "author": "LingoBlend",
+  "version": "1.2.1",
+  "files": ["manifest.json", "device.json", "README.md", "DETAILS.md"]
+}
