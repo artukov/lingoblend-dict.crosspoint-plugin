@@ -34,7 +34,7 @@
   },
   "description": "Companion dictionaries for your blended books, and for the free library.",
   "author": "LingoBlend",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "token": {
     "file": "/.crosspoint/lingoblend.json",
     "path": "token"

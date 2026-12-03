@@ -42,8 +42,8 @@ The catalog offers three editions of each book:
 
 ## Requirements
 
-CrossPoint **2.0 or newer** for the plugin itself — until 2.0 is released, a
-Nightly build or the 2.0 release candidate — with **Settings → Connectivity →
-Plugins** set to **Enabled**. The dictionaries work on **1.6.0+**, where
-dictionary lookup shipped — on those builds use the plain download above
-instead.
+CrossPoint **2.0 or newer** for the plugin itself (2.0 is the stable release
+since November 2026; install or update it at https://crosspointreader.com/install),
+with **Settings → Connectivity → Plugins** set to **Enabled**. The dictionaries
+work on **1.6.0+**, where dictionary lookup shipped — on 1.6, use the plain
+download above instead.
